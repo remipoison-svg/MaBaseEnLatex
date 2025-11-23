@@ -1,0 +1,11 @@
+# Dépendances principales
+PySide6
+
+# Outils de build (recommandés)
+pyinstaller
+pyinstaller-hooks-contrib
+
+# Outils de développement (optionnels)
+# pytest
+# black
+# mypy
